@@ -124,7 +124,7 @@ How to run the project
 You only need Python.
 
 1. Clone the repository
-git clone https://github.com/your-username/transaction-anomaly-detection.git
+https://github.com/Brian-Nziza/Anomaly-detection-risk-scoring-.git
 cd transaction-anomaly-detection
 
 2. (Optional) Create a virtual environment
