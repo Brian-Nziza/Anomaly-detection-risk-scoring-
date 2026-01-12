@@ -190,13 +190,13 @@ combine simple rules with model scores
 
 move toward streaming data
 
-What I learned
+What I learned on this fun little project:
 
-Working on this project helped me understand:
 
-why unsupervised methods are common in finance
 
-how much feature design matters
+- why unsupervised methods are common in finance/data science
 
-how systems can surface risk without pretending to be certain
+- how much feature design matters
+
+- how systems can surface risk without pretending to be certain
 
