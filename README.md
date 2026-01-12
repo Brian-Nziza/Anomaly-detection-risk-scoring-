@@ -1,4 +1,4 @@
-Transaction Anomaly Detection
+Transaction data Anomaly Detection
 
 Brief overview
 
@@ -125,9 +125,9 @@ You only need Python.
 
 1. Clone the repository
 https://github.com/Brian-Nziza/Anomaly-detection-risk-scoring-.git
-cd transaction-anomaly-detection
+cd tas
 
-2. (Optional) Create a virtual environment
+2. Optional method: Create a virtual environment
 python -m venv venv
 source venv/bin/activate
 
@@ -178,9 +178,8 @@ no regulatory constraints
 
 These choices were intentional to keep the focus on behavior and learning.
 
-What I would improve next
+What I plan to improve.:
 
-If I continued this project, I would:
 
 add detection for behavior drift over time
 
@@ -190,7 +189,8 @@ combine simple rules with model scores
 
 move toward streaming data
 
-What I learned on this fun little project:
+
+What I learned on this project:
 
 
 
